@@ -5,6 +5,10 @@ IPFS SOUKO
 Application
 
 ## Project Description
+IPFS SOUKO is a digital archive service that enables smooth uploading and downloading of data between conventional storage (including cloud) and IPFS/Filecoin distributed storage.
+
+IPFS and Filecoin are cutting-edge technologies, and there are still very few people who are proficient in handling them. The simple UI/UX of IPFS SOUKO allows anyone to store (upload) or retrieve (download) their data to IPFS or Filecoin distributed storage.
+
 
 
 ## Project Status
@@ -18,6 +22,7 @@ IPFS SOUKO has released the first version, which has completed basic functions. 
 
 ## Target Audience
 <!--Describe who will be your project's users-->
+Those who manage digital archive
 
 ## Rough estimated user base (if applicable)
 <!--How many users do you have right now?-->
@@ -27,6 +32,7 @@ IPFS SOUKO has released the first version, which has completed basic functions. 
 
 ## Website
 <!--Link your website if available-->
+https://ipfs-souko.nonentropy.jp/
 
 ## Docs
 <!--Including a link to your project docs!-->
