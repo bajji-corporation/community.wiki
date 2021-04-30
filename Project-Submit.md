@@ -78,11 +78,11 @@ Our team have been engaged on Filecoin network since 2017. Our goal is to build 
 ## How the community can engage
 GitHub Discussion: <!--Start a disucssion with the community here: https://github.com/filecoin-project/community/discussions/new and attach the link!-->  
 Email:info@nonentropy.kjp  
-Slack:  
-Twitter:  
-Discord:  
-Telegram:  
-WeChat:  
+Slack:  coming soon
+Twitter: coming soon  
+
 
 ## How to Contribute
 <!--How can the community contribute to your project?-->
+* Discussion 
+* Joint development for improvement of Filecon network security 
