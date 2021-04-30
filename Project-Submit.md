@@ -52,20 +52,20 @@ https://nonentropy.jp/news/nonentropy-japan-to-begin-joint-research-with-graduat
 About 20
 
 ### Team members  
-Noritaka Kobayashi, blockchain specialist, founded crypto exchange in 2016, and ICO in 2016 as well. Member of Microsoft blockchain startup
-Makoto Fujio, blockchain specialist, mining specialist, filecoin management specialist
-Koya Onodera, blockchain service developer
-Akira Tsuruoka, blockchain specialist
-Akira Igarashi, blockchain specialist
-Daichi Saito, blockchain service developer
-Yuya Tabata, blockchain service developer
-Ryo Ajima, blockchain service developer
-Kohei Maruyoshi, blockchain specialist
-Mitsunori Yasuda, blockchain business development manager
-Takumi Nishimura, blockchain business development manager
-Naoki Kasahara, blockchain business development manager
-Kotaro Iwakiri, blockchain business development manager
-Takayuki Nishitani, blockchain business development manager, security specialist
+* Noritaka Kobayashi, blockchain specialist, founded crypto exchange in 2016, and ICO in 2016 as well. Member of Microsoft blockchain startup
+* Makoto Fujio, blockchain specialist, mining specialist, filecoin management specialist
+* Koya Onodera, blockchain service developer
+* Akira Tsuruoka, blockchain specialist
+* Akira Igarashi, blockchain specialist
+* Daichi Saito, blockchain service developer
+* Yuya Tabata, blockchain service developer
+* Ryo Ajima, blockchain service developer
+* Kohei Maruyoshi, blockchain specialist
+* Mitsunori Yasuda, blockchain business development manager
+* Takumi Nishimura, blockchain business development manager
+* Naoki Kasahara, blockchain business development manager
+* Kotaro Iwakiri, blockchain business development manager
+* Takayuki Nishitani, blockchain business development manager, security specialist
 
 ## How the community can engage
 GitHub Discussion: <!--Start a disucssion with the community here: https://github.com/filecoin-project/community/discussions/new and attach the link!-->  
