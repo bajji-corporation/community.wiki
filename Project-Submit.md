@@ -1,5 +1,6 @@
 ## Project Name
 NonEntropy Japan, IPFS SOUKO　and Joint Research with Graduate School of Information Science and Technology, Osaka University
+![logo](https://gyazo.com/eac5a61fcdde999d269721c7ce5b4227.jpeg)
 
 ## Category 
 Application, IPFS/Filecoin cloud storage services.
