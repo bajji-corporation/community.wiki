@@ -1,19 +1,22 @@
 ## Project Name
-IPFS SOUKO
+NonEntropy Japan, IPFS SOUKO　and Joint Research with Graduate School of Information Science and Technology, Osaka University
 
 ## Category 
-Application
+Application, IPFS/Filecoin cloud storage services.
 
 ## Project Description
 IPFS SOUKO is a digital archive service that enables smooth uploading and downloading of data between conventional storage (including cloud) and IPFS/Filecoin distributed storage.
 
 IPFS and Filecoin are cutting-edge technologies, and there are still very few people who are proficient in handling them. The simple UI/UX of IPFS SOUKO allows anyone to store (upload) or retrieve (download) their data to IPFS or Filecoin distributed storage.
 
-
+NonEntropy Japan Launches Joint Research with Osaka University on
+* The Optimization of the IPFS/Filecoin network performance, and labor-saving and data allocation in the distributed network.
+* Security Enhancement to Promote IPFS/Filecoin Distributed Storage
 
 ## Project Status
 <!--brainstorming, fundraising, under development, beta, shipped, etc-->
-IPFS SOUKO has released the first version, which has completed basic functions. More functions are beening developed. 
+IPFS SOUKO has released the first version, which has completed basic functions. More functions are being developed.
+Joint research with Osaka university has started on 1st April, 2021.
 
 特徴など記載
 
@@ -34,6 +37,9 @@ Those who manage digital archive
 <!--Link your website if available-->
 https://ipfs-souko.nonentropy.jp/
 
+News release about Joint research
+https://nonentropy.jp/news/nonentropy-japan-to-begin-joint-research-with-graduate-school-of-information-science-and-technology-osaka-university/
+
 ## Docs
 <!--Including a link to your project docs!-->
 
@@ -41,12 +47,27 @@ https://ipfs-souko.nonentropy.jp/
 <!-- Introduce your amazing team - how many team members are working on this project and who are they?-->
 
 ### Team Size  
+About 20
 
 ### Team members  
+Noritaka Kobayashi, blockchain specialist, founded crypto exchange in 2016, and ICO in 2016 as well. Member of Microsoft blockchain startup
+Makoto Fujio, blockchain specialist, mining specialist, filecoin management specialist
+Koya Onodera, blockchain service developer
+Akira Tsuruoka, blockchain specialist
+Akira Igarashi, blockchain specialist
+Daichi Saito, blockchain service developer
+Yuya Tabata, blockchain service developer
+Ryo Ajima, blockchain service developer
+Kohei Maruyoshi, blockchain specialist
+Mitsunori Yasuda, blockchain business development manager
+Takumi Nishimura, blockchain business development manager
+Naoki Kasahara, blockchain business development manager
+Kotaro Iwakiri, blockchain business development manager
+Takayuki Nishitani, blockchain business development manager, security specialist
 
 ## How the community can engage
 GitHub Discussion: <!--Start a disucssion with the community here: https://github.com/filecoin-project/community/discussions/new and attach the link!-->  
-Email:  
+Email:info@nonentropy.kjp  
 Slack:  
 Twitter:  
 Discord:  
