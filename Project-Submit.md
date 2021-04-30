@@ -22,6 +22,8 @@ Joint research with Osaka university has started on 1st April, 2021.
 
 ## Previews
 <!--Add some screenshots to give a preview of your product-->
+[IPFS SOUKO image](https://gyazo.com/748f7b883779a2163332d8442a73e662.png)
+[IPFS SOUKO structure](https://gyazo.com/fda07acd1415e71eed26b429510f6516.png)
 
 ## Target Audience
 <!--Describe who will be your project's users-->
