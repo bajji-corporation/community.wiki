@@ -61,6 +61,8 @@ Our team have been engaged on Filecoin network since 2017. Our goal is to build 
 
 ### Team members  
 * Noritaka Kobayashi, Ph.D, blockchain specialist, founded crypto exchange in 2016, and ICO in 2016 as well. Member of Microsoft blockchain startup
+https://www.linkedin.com/in/noritaka88ta/
+<!--
 * Makoto Fujio, blockchain specialist, mining specialist, filecoin management specialist
 * Koya Onodera, blockchain service developer
 * Akira Tsuruoka, blockchain specialist
@@ -73,7 +75,7 @@ Our team have been engaged on Filecoin network since 2017. Our goal is to build 
 * Takumi Nishimura, blockchain business development manager
 * Naoki Kasahara, blockchain business development manager
 * Kotaro Iwakiri, blockchain business development manager
-* Takayuki Nishitani, blockchain business development manager, security specialist
+* Takayuki Nishitani, blockchain business development manager, security specialist-->
 
 ## How the community can engage
 GitHub Discussion: <!--Start a disucssion with the community here: https://github.com/filecoin-project/community/discussions/new and attach the link!-->  
