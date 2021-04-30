@@ -1,5 +1,6 @@
 ## Project Name
 NonEntropy Japan, IPFS SOUKO　and Joint Research with Graduate School of Information Science and Technology, Osaka University
+
 ![logo](https://gyazo.com/eac5a61fcdde999d269721c7ce5b4227.jpeg)
 
 ## Category 
@@ -14,12 +15,13 @@ NonEntropy Japan Launches Joint Research with Osaka University on
 * The Optimization of the IPFS/Filecoin network performance, and labor-saving and data allocation in the distributed network.
 * Security Enhancement to Promote IPFS/Filecoin Distributed Storage
 
+![osaka univ](https://gyazo.com/b3d56626d62d4550ca6ddfa7f1e87d53.jpeg)
+
 ## Project Status
 <!--brainstorming, fundraising, under development, beta, shipped, etc-->
-IPFS SOUKO has released the first version, which has completed basic functions. More functions are being developed.
 Joint research with Osaka university has started on 1st April, 2021.
+IPFS SOUKO has released the first version, which has completed basic functions on 19th April. More functions are being developed.
 
-特徴など記載
 
 ## Previews
 <!--Add some screenshots to give a preview of your product-->
@@ -28,13 +30,15 @@ Joint research with Osaka university has started on 1st April, 2021.
 
 ## Target Audience
 <!--Describe who will be your project's users-->
-Those who manage digital archive
+Those who manage digital archive and take care of Filecoin storage system
 
 ## Rough estimated user base (if applicable)
 <!--How many users do you have right now?-->
+About 5,000 as of April 2021.
 
 ## Github repo
 <!--Attach a link to your GitHub repo if it's OSS-->
+Currently, it is not OSS but part of our IPFS gateway API set will be OSS.
 
 ## Website
 <!--Link your website if available-->
@@ -45,6 +49,7 @@ https://nonentropy.jp/news/nonentropy-japan-to-begin-joint-research-with-graduat
 
 ## Docs
 <!--Including a link to your project docs!-->
+https://nonentropy.jp/news/ipfs-souko/
 
 ## Team Info
 <!-- Introduce your amazing team - how many team members are working on this project and who are they?-->
@@ -52,8 +57,10 @@ https://nonentropy.jp/news/nonentropy-japan-to-begin-joint-research-with-graduat
 ### Team Size  
 About 20
 
+Our team have been engaged on Filecoin network since 2017. Our goal is to build the largest Filecoin distributed storage center in Japan.
+
 ### Team members  
-* Noritaka Kobayashi, blockchain specialist, founded crypto exchange in 2016, and ICO in 2016 as well. Member of Microsoft blockchain startup
+* Noritaka Kobayashi, Ph.D, blockchain specialist, founded crypto exchange in 2016, and ICO in 2016 as well. Member of Microsoft blockchain startup
 * Makoto Fujio, blockchain specialist, mining specialist, filecoin management specialist
 * Koya Onodera, blockchain service developer
 * Akira Tsuruoka, blockchain specialist
